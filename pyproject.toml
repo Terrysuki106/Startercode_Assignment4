@@ -1,7 +1,12 @@
 [build-system]
-requires=["setuptools>=61"]
-build-backend="setuptools.build_meta"
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name="movie-booking-system"
-version="1.0.0"
-description="Assignment starter repository"
+name = "movie-booking-system"
+version = "1.0.0"
+description = "A Python application for booking movie tickets and tracking available seats."
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
